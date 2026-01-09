@@ -123,7 +123,7 @@ customer-segmentation/
 
 **Dereje Danie Meja**
 
-- GitHub: [@bluedays](https://github.com/bluedays)
+- GitHub: [@dereye](https://github.com/dereye)
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
