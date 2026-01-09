@@ -66,7 +66,7 @@ Each cluster is analyzed and translated into actionable business segments with c
 
 ```bash
 # Clone the repository
-git clone https://github.com/bluedays/customer-segmentation.git
+git clone https://github.com/dereye/customer-segmentation.git
 cd customer-segmentation
 
 # Install dependencies
